@@ -1,0 +1,37 @@
+# Informationen zu einigen Wayfarer Erweiterungs-Scripten
+## Wayfarer Plus (WF+)
+Type: Browser-Erweiterung (Firefox, Chrome)
+
+seit dem Wayfarer-Update von August 2021 nicht mehr funktionsfähig
+
+## Wayfarer Plus Ultra
+Type: Browser-Erweiterung (Firefox - Add-On store, Chrome z.Z. manuell zu installieren)
+
+Neuentwicklung durch einen der Co-Autoren von WF+. Bietet allerdings zu Zeit nur einen Teil der ursprünglichen Funktionalität. Nutzer können über die nächsten zu entwicklenden Funktionen abstimmen.
+
+https://github.com/mariomc/WayfarerPlusUltra
+
+## Wayfarer Toolkit
+(gestartet als Wayfarer Minus)
+
+Type: Browser-Erweiterung (manuelle Installation)
+
+Vom ursprünglichen Autor von WF+. Stellt eine Schnittstelle zu den internen Datenstrukturen von Wayfarer zur Verfügung und soll das Entwickeln eigener Wayfarer-Userscripte erleichtern. Leider hat der Autor die Entwicklung eingestellt, so dass bei einem der nächsten Wayfarer-Update dieses Toolkit wohl auch nicht mehr funktinoieren wird. Er hat auch seine Repositiories gelöscht oder auf privat gestellt, so dass der ursprüngliche Code nicht mehr zur Verfügung steht.
+
+Ein Fork (Kopie) des Repositories findet sich unter: https://github.com/AlterTobi/WayFarer-Toolkit
+
+## Wayfarer Toolkit Userscripts
+Type: Userscript (Tampermonkey oder ähnliches erforderlich)
+
+Hier findet man Scripte, die das Wayfarer Toolkit als Basis haben und einzelne Funktionen von WF+ wieder zur Verfügung stellen.
+
+* ebenfalls vom Autor von WF+, als Fork: https://github.com/AlterTobi/MrJPGames-WayFarer-Toolkit-Userscripts
+* meine Scripte: https://github.com/AlterTobi/WayFarer-Toolkit-Userscripts
+
+## weitere Userscripte
+Es gibt noch weitere Scripte, welche unabhängig von WF+ oder WF Toolkit funktionieren. Z.B. der Wayfarer Planner/Exporter.
+Da ich diese Scripte nicht alle selbst ausprobiert habe, hier einfach ungeordnet die Links zu den Autoren/Scripten
+
+* https://github.com/tehstone?tab=repositories
+* https://gitlab.com/fotofreund0815/opr-stats
+* https://gitlab.com/AlfonsoML

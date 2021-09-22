@@ -18,7 +18,7 @@ Type: Browser-Erweiterung (manuelle Installation)
 
 Vom ursprünglichen Autor von WF+. Stellt eine Schnittstelle zu den internen Datenstrukturen von Wayfarer zur Verfügung und soll das Entwickeln eigener Wayfarer-Userscripte erleichtern. Leider hat der Autor die Entwicklung eingestellt, so dass bei einem der nächsten Wayfarer-Update dieses Toolkit wohl auch nicht mehr funktinoieren wird. Er hat auch seine Repositiories gelöscht oder auf privat gestellt, so dass der ursprüngliche Code nicht mehr zur Verfügung steht.
 
-Ein Fork (Kopie) des Repositories findet sich unter: https://github.com/AlterTobi/WayFarer-Toolkit
+Einen Fork (Kopie) des Repositories findet sich unter: https://github.com/AlterTobi/WayFarer-Toolkit
 
 ## Wayfarer Toolkit Userscripts
 Type: Userscript (Tampermonkey oder ähnliches erforderlich)

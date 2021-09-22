@@ -2,4 +2,4 @@
 
 List of topics
 * [[about this repository]]
-* Infos zu [[Wayfarer Erweiterungen]]
+* Infos zu [[Wayfarer Erweiterungen|Infos-zu-Wayfarer-Erweiterungen]]

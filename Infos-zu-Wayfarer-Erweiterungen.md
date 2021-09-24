@@ -11,6 +11,9 @@ Neuentwicklung durch einen der Co-Autoren von WF+. Bietet allerdings zu Zeit nur
 
 https://github.com/mariomc/WayfarerPlusUltra
 
+### Telegram-Gruppe für WF+/Ultra
+https://t.me/joinchat/B1ceWQ5xy3wT03gjkq0Few
+
 ## Wayfarer Toolkit
 (gestartet als Wayfarer Minus)
 

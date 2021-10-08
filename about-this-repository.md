@@ -1,0 +1,1 @@
+this repo ist closed, because the developer of Wayfarer Toolkit has abondoned it's work.

@@ -1,3 +1,10 @@
+Die Informationen hier werden nicht mehr gepflegt.
+
+Eine aktuelle Version gibt es hier: https://github.com/AlterTobi/Wayfarer-Extension-Scripts/wiki/Infos-zu-Wayfarer-Erweiterungen
+
+
+***
+
 # Informationen zu einigen Wayfarer Erweiterungs-Scripten
 ## Wayfarer Plus (WF+)
 Type: Browser-Erweiterung (Firefox, Chrome)
